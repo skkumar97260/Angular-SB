@@ -1,0 +1,65 @@
+# ================================
+# Angular / Frontend
+# ================================
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Angular cache & coverage
+/.angular/cache
+.sass-cache/
+coverage/
+typings/
+
+# Environment files (⚠️ keep secrets safe, commit only example)
+src/environments/environment*.ts
+!src/environments/environment.example.ts
+
+# ================================
+# Spring Boot / Backend
+# ================================
+/target
+/build
+/out
+*.log
+*.tmp
+*.bak
+
+# Ignore packaged artifacts
+*.jar
+*.war
+*.ear
+
+# Database dumps
+*.sql
+*.sqlite
+
+# ================================
+# OS / Misc
+# ================================
+.DS_Store
+Thumbs.db

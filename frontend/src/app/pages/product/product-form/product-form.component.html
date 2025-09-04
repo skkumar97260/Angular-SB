@@ -1,0 +1,32 @@
+<div class="p-6 max-w-lg mx-auto">
+  <h2 class="text-xl font-bold mb-4">{{ id ? 'Edit Product' : 'Create Product' }}</h2>
+
+  <form (ngSubmit)="save()" class="space-y-4">
+    <div>
+      <label class="block mb-1">Name</label>
+      <input 
+        [ngModel]="name()" 
+        (ngModelChange)="name.set($event)" 
+        name="name" 
+        class="w-full border p-2 rounded" 
+      />
+    </div>
+
+    <div>
+      <label class="block mb-1">Price</label>
+      <input 
+        type="number" 
+        [ngModel]="price()" 
+        (ngModelChange)="price.set($event)" 
+        name="price" 
+        class="w-full border p-2 rounded" 
+      />
+    </div>
+
+    <p class="text-red-600" *ngIf="errorMsg()">{{ errorMsg() }}</p>
+
+    <button type="submit" class="px-4 py-2 bg-green-600 text-white rounded">
+      {{ id ? 'Update' : 'Create' }}
+    </button>
+  </form>
+</div>
